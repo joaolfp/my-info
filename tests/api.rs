@@ -1,8 +1,8 @@
 use tokio::test;
 
-use crate::repo::*;
+use my_info::repo::*;
 
-use crate::info::*;
+use my_info::info::*;
 
 #[test]
 async fn test_make_request() {

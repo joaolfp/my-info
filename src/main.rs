@@ -1,12 +1,6 @@
-mod header;
-mod info;
-mod repo;
-#[cfg(test)]
-mod tests;
-
-use crate::header::*;
-use crate::info::*;
-use crate::repo::*;
+use my_info::header::*;
+use my_info::info::*;
+use my_info::repo::*;
 
 #[tokio::main]
 async fn main() -> Result<(), reqwest::Error> {

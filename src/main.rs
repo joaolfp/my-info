@@ -1,6 +1,7 @@
 mod header;
 mod info;
 mod repo;
+#[cfg(test)]
 mod tests;
 
 use crate::header::*;

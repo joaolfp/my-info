@@ -1,5 +1,5 @@
 hard_tabs = true
-tab_spaces = 2
+tab_spaces = 4
 imports_granularity = "Item"
 group_imports = "StdExternalCrate"
 use_field_init_shorthand = true
